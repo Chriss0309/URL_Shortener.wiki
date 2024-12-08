@@ -1,5 +1,3 @@
-# Security Implementation
-
 ## Rate Limiting & Protection
 
 The application utilizes the `rack-attack` gem to implement a robust and comprehensive request throttling system:
