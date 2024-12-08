@@ -1,5 +1,3 @@
-# URL Path Generation & Encoding
-
 ## Core Concept
 This URL shortener leverages base62 encoding to convert database IDs into shorter, URL-friendly strings. Base62 is ideal for this purpose because:
 - It uses alphanumeric characters (`0-9`, `a-z`, `A-Z`), making it compact and readable.
